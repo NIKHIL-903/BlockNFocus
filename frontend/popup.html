@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlockNFocus</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero-card">
+            <p class="eyebrow">Daily Focus Companion</p>
+            <h1>BlockNFocus</h1>
+            <p class="hero-copy">Plan the next thing, protect your attention, and keep momentum going.</p>
+            <blockquote class="quote-panel">
+                <p id="quoteText">Loading a fresh quote...</p>
+            </blockquote>
+        </section>
+
+        <section class="panel panel-focus">
+            <div class="panel-heading">
+                <div>
+                    <p class="section-label">Focus Session</p>
+                    <h2>Protect your work time</h2>
+                </div>
+                <span id="sessionBadge" class="session-badge session-off">OFF</span>
+            </div>
+
+            <div class="focus-grid">
+                <label class="field">
+                    <span>Duration in minutes</span>
+                    <input type="number" id="focusDuration" min="1" max="1440" placeholder="25">
+                </label>
+
+                <label class="toggle-row" id="allowBreakContainer">
+                    <input type="checkbox" id="allowBreak">
+                    <span>Allow me to end this session early</span>
+                </label>
+            </div>
+
+            <div class="focus-summary">
+                <div class="metric-card">
+                    <p class="metric-label">Session status</p>
+                    <p id="focusStatus" class="metric-value">Focus mode is off</p>
+                </div>
+                <div class="metric-card">
+                    <p class="metric-label">Total deep work</p>
+                    <p id="totalTime" class="metric-value">0h 0m</p>
+                </div>
+            </div>
+
+            <button id="toggleFocus" class="primary-btn">Start focus session</button>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <div>
+                    <p class="section-label">Task List</p>
+                    <h2>What matters next?</h2>
+                </div>
+            </div>
+
+            <div class="input-row">
+                <input type="text" id="taskInput" placeholder="Add a task you want to finish">
+                <button id="addTask" class="secondary-btn">Add</button>
+            </div>
+
+            <ul id="taskList" class="list-board empty-state-ready"></ul>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <div>
+                    <p class="section-label">Blocked Sites</p>
+                    <h2>Keep distractions out</h2>
+                </div>
+            </div>
+
+            <div class="input-row">
+                <input type="text" id="siteInput" placeholder="youtube.com">
+                <button id="addSite" class="secondary-btn">Add</button>
+            </div>
+
+            <p class="helper-text">Tip: add short patterns like `youtube.com` or `instagram.com`.</p>
+            <ul id="siteList" class="list-board empty-state-ready"></ul>
+        </section>
+    </main>
+
+    <script src="popup.js"></script>
+</body>
+</html>
