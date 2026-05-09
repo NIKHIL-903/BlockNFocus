@@ -57,18 +57,15 @@ The popup fetches random motivational quotes using the API Ninjas quotes API.
 ## Popup UI
 
 ```md
-![Setting Up Timer](./assets/icons/Setting%20Up%20Timer.png)
+![Setting Up Timer](./Screenshots/setting-timer.png)
 ```
 ```md
-![Blocked Sites](./assets/icons/Blocked%20Sites.png)
+![Blocked Sites](./Screenshots/blocked-sites.png)
 ```
 ```md
-![Task List](./assets/icons/Task%20List.png)
+![Task List](./Screenshots/task-list.png)
 ```
 
-```md
-![Redirect Page](./assets/icons/Redirect%20Page.png)
-```
 
 ## Redirect Page
 
