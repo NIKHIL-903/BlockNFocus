@@ -6,22 +6,22 @@
   "permissions": ["storage", "declarativeNetRequest", "declarativeNetRequestWithHostAccess"],
   "host_permissions": ["<all_urls>"],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "src/background/background.js"
   },
   "icons": {
-    "16": "icons/icon16.png",
-    "48": "icons/icon48.png"
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png"
   },
   "action": {
-    "default_popup": "popup.html",
+    "default_popup": "src/popup/popup.html",
     "default_icon": {
-      "16": "icons/icon16.png",
-      "48": "icons/icon48.png"
+      "16": "assets/icons/icon16.png",
+      "48": "assets/icons/icon48.png"
     }
   },
   "web_accessible_resources": [
     {
-      "resources": ["redirect.html"],
+      "resources": ["src/redirect/redirect.html", "src/redirect/redirect.css"],
       "matches": ["<all_urls>"]
     }
   ]

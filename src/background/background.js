@@ -93,7 +93,7 @@ async function restoreFocusSession() {
 }
 
 async function syncBlockingRules() {
-    const redirectUrl = chrome.runtime.getURL("redirect.html");
+    const redirectUrl = chrome.runtime.getURL("src/redirect/redirect.html");
     const { blocklist } = await chrome.storage.sync.get(BLOCKLIST_KEY);
     const sites = Array.isArray(blocklist) ? blocklist : [];
 
