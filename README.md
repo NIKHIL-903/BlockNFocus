@@ -70,7 +70,7 @@ The popup fetches random motivational quotes using the API Ninjas quotes API.
 ## Redirect Page
 
 
-![Redirect Screenshot](./screenshots/redirect.png)
+![Redirect Screenshot](./screenshots/redirect-page.png)
 
 
 ---
